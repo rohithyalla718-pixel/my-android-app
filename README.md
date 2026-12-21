@@ -1,4 +1,4 @@
-# My Android App
+# 📱 My First Android App
 
 A clean Android application built with **Kotlin** in **Android Studio**, designed with a modern edge-to-edge UI and tested on a real Android phone.
 
