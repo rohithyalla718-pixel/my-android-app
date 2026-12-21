@@ -2,6 +2,10 @@
 
 A clean Android application built with **Kotlin** in **Android Studio**, designed with a modern edge-to-edge UI and tested on a real Android phone.
 
+## Output
+
+![App output on phone](docs/app-output.png)
+
 ## Highlights
 
 - **Kotlin + AndroidX** — modern, concise Android development
