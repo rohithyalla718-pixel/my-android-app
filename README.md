@@ -72,6 +72,33 @@ corner radius change from Kotlin in one line:
 button.background = gradient(start = "#312E81", end = "#C026D3", radiusDp = 28f)
 ```
 
+## 📁 Project Structure
+
+```text
+my-android-app/
+├── app/
+│   └── src/
+│       ├── main/
+│       │   ├── java/com/androidapp/myapplication/
+│       │   │   └── MainActivity.kt        # Buttons, validation, success card
+│       │   ├── res/
+│       │   │   ├── layout/
+│       │   │   │   └── activity_main.xml  # Custom UI layout
+│       │   │   ├── values/                # Colors, strings, themes
+│       │   │   └── mipmap-*/              # App launcher icons
+│       │   └── AndroidManifest.xml
+│       ├── test/                          # Unit tests
+│       └── androidTest/                   # Instrumented tests
+├── docs/
+│   ├── app-icon.png
+│   ├── demo.gif
+│   ├── demo.mp4
+│   └── screenshots/
+├── build.gradle.kts
+├── settings.gradle.kts
+└── README.md
+```
+
 ## 🛠️ Tech Stack
 
 | Area | Technology |
