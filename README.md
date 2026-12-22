@@ -1,65 +1,101 @@
-# 📱 My First Android App
+<div align="center">
 
-A clean Android application built with **Kotlin** in **Android Studio**, designed with a modern edge-to-edge UI and tested on a real Android phone.
+<img src="docs/app-icon.png" width="150" alt="Custom UI Component Library app icon" />
 
-## Output
+# ✨ Custom UI Component Library
 
-![App output on phone](docs/app-output.png)
+### Module 1 · Hands-on 1 — Mobile Application Development using Android
 
-## Highlights
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)](https://developer.android.com/studio)
+[![Material 3](https://img.shields.io/badge/Material%203-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white)](https://m3.material.io/)
+[![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
 
-- **Kotlin + AndroidX** — modern, concise Android development
-- **Edge-to-edge display** — content draws beautifully behind the system bars, with proper window-inset handling so nothing is hidden
-- **ConstraintLayout UI** — responsive layout that adapts to different screen sizes
-- **Material theming** — day and night themes included
-- **Tested on a real device** — built, installed and verified on an Android phone, not just an emulator
+A polished Android showcase of **reusable, customizable UI components** — stylized
+gradient buttons and smart validated input fields, styled from **XML or Kotlin**,
+built and tested on a real Android phone.
 
-## Tech Stack
+**By Rohith Yalla**
 
-| Area | Technology |
-|---|---|
-| Language | Kotlin |
-| IDE | Android Studio |
-| UI | ConstraintLayout, AndroidX AppCompat |
-| Build | Gradle (Kotlin DSL) |
-| Min. approach | Edge-to-edge with WindowInsets |
+</div>
 
-## Project Structure
+---
 
-```text
-app/
-  src/
-    main/
-      java/com/androidapp/myapplication/
-        MainActivity.kt        # App entry point, edge-to-edge setup
-      res/
-        layout/activity_main.xml
-        values/                # Colors, strings, themes
-        values-night/          # Dark theme
-        mipmap-*/              # Launcher icons
-    test/                      # Unit tests
-    androidTest/               # Instrumented tests
+## 🎬 Demo
+
+<div align="center">
+
+<img src="docs/demo.gif" width="320" alt="Demo of the Custom UI Component Library app" />
+
+**▶️ [Watch the full demo video (MP4)](docs/demo.mp4)**
+
+</div>
+
+| Stylized Buttons | Validated Form & Success |
+| :---: | :---: |
+| <img src="docs/screenshots/01-buttons.png" width="280" alt="Stylized buttons screen" /> | <img src="docs/screenshots/02-validated-form.png" width="280" alt="Validated input fields with success card" /> |
+
+---
+
+## ✨ Highlights
+
+- **Animated gradient header** — indigo → violet with floating glow orbs
+- **Custom app icon** — designed for this project, adaptive-icon safe
+- **Press feedback** — buttons respond with a soft shrink + shadow
+- **Live validation** — errors shake, turn red and explain themselves; valid fields turn green with "Looks good ✓"
+- **Password strength meter** — animated progress with live feedback
+- **Success card** — a clean summary after a valid submit, password never shown
+
+## 🎛️ Component 1 — Stylized Buttons
+
+| Style | Look | Interaction |
+| --- | --- | --- |
+| **Filled** | Indigo → violet gradient, white bold text | Tap to cycle gradient palettes from Kotlin |
+| **Outline** | White with a colored border | Tap to toggle corner radius |
+| **Soft** | Light violet tint | Tap for feedback |
+
+## 🧩 Component 2 — Validated Input Fields
+
+| Field | Rule | Feedback |
+| --- | --- | --- |
+| Full name | Non-empty, letters | Green border + "Looks good ✓" |
+| Email | Valid email pattern | Red error + shake when invalid |
+| Phone | 10 digits | Live check while typing |
+| Password | Minimum length + strength | Animated strength meter |
+
+## 🎨 Customize
+
+Buttons are drawn programmatically with `GradientDrawable`, so palettes and
+corner radius change from Kotlin in one line:
+
+```kotlin
+button.background = gradient(start = "#312E81", end = "#C026D3", radiusDp = 28f)
 ```
 
-## How to Run
+## 🛠️ Tech Stack
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/rohithyalla718-pixel/my-android-app.git
-   ```
-2. Open the project in **Android Studio**.
-3. Connect an Android phone (USB debugging on) or start an emulator.
-4. Click **Run ▶** — the app installs and launches on the device.
+| Area | Technology |
+| --- | --- |
+| Language | Kotlin |
+| IDE | Android Studio |
+| UI | XML layouts, Material 3, custom drawables |
+| Build | Gradle (Kotlin DSL) |
 
-## What I Learned
+## ▶️ How to Run
 
-- Setting up a complete Android Studio project from scratch
-- Kotlin activity lifecycle and `onCreate` flow
-- Edge-to-edge UI with `enableEdgeToEdge()` and window insets
-- ConstraintLayout positioning
-- Building, installing and running on a physical device
+1. Clone: `git clone https://github.com/rohithyalla718-pixel/my-android-app.git`
+2. Open in **Android Studio**
+3. Connect an Android phone (USB debugging on) or start an emulator
+4. Click **Run ▶**
 
-## Author
+## 📚 What I Learned
 
-**Rohith Yalla**
-GitHub: [@rohithyalla718-pixel](https://github.com/rohithyalla718-pixel)
+- Building reusable custom UI components in Android
+- Drawing gradients and rounded shapes in Kotlin
+- Live form validation with friendly error feedback
+- Adaptive app icons with Image Asset
+- Testing on a real device
+
+## 👨‍💻 Author
+
+**Rohith Yalla** — [@rohithyalla718-pixel](https://github.com/rohithyalla718-pixel)
