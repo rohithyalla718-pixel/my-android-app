@@ -3,7 +3,7 @@
     <string name="chip_text">PRÁCTICA 2 · MÓDULO 1</string>
     <string name="title_text">App de Soporte\nMultilingüe</string>
     <string name="subtitle_text">Una app, muchos idiomas: con recursos de texto y calificadores de recursos.</string>
-    <string name="greeting_text">¡Hola, Rohith! 👋</string>
+    <string name="greeting_text">¡Hola, ROHITH YALLA! 👋</string>
     <string name="welcome_text">Bienvenido al mundo de la internacionalización. Cambia el idioma abajo y mira cómo cada palabra de esta pantalla se transforma al instante.</string>
     <string name="choose_language">🌐 Elige tu idioma</string>
     <string name="current_language">Idioma actual: Español</string>
